@@ -1,0 +1,32 @@
+# .NET build artefatos
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+
+# Test results & coverage
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage*.xml
+coverage*.json
+
+# Arquivos de ambiente
+.env
+.env.*
+!.env.example
+
+# IDE / Editores
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+
+# Arquivos de SO
+.DS_Store
+Thumbs.db
